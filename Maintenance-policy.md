@@ -1,4 +1,4 @@
-# Maintenance policy
+1. # Maintenance policy
 
 ***NOTE***: This page shows how maintainers maintain and sync the codes between github and icedtea.
 If you are contributor, you do not need to read this. If you are maintainer, you MUST read.
@@ -24,15 +24,15 @@ We use several repositories and branches as master, develop, release and feature
 4. `git am -3 <above URL>` at your local repository of `master`. If you get a conflict, fix it and `git am -continue`.
 5. Add a small fixes at local repository.
  * ChangeLog
-6. Commit the fixes and change commit-message(s) which follow the icedtea format style as the below.
+6. Commit the fixes and change commit-message(s) which follow the icedtea format style[1].
  1. PR have a single commit: `git commit --amend`
  2. PR have multiple commits: `git rebase -i origin/master`
+7. `push -u origin master`
+
+[1]: Example of icedtea formatted message.
 ```txt
 Bug 2756: The location of "Apply" button in "Exclude Filter".
 
 http://icedtea.classpath.org/bugzilla/show_bug.cgi?id=2756
 Closes #<Number of issue on github>
 ```
-7. `push -u origin master`
-
-

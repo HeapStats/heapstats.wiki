@@ -24,7 +24,7 @@ We use several repositories and branches as master, develop, release and feature
 4. `git am -3 <above URL>` at your local repository of `master`. If you get a conflict, fix it and `git am -continue`.
 5. Add a small fixes at local repository.
  * ChangeLog
-6. Commit the fixes and change commit-message(s) which follow the icedtea format style[1].
+6. Commit the fixes and modify commit-message(s) to follow the icedtea format style[1].
  1. PR have a single commit: `git commit --amend`
  2. PR have multiple commits: `git rebase -i origin/master`
 7. `push -u origin master`

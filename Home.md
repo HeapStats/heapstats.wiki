@@ -2,4 +2,4 @@
 
 The official site is hosted at icedtea community: http://icedtea.classpath.org/wiki/HeapStats
 
- * [[Maintenance policy]]
+ * [[Maintenance policy with mercurial/icedtea]]

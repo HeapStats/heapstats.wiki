@@ -17,7 +17,7 @@ We use several repositories and branches as master, develop, release and feature
 
 ### merge from topic-branches
 
-0. Install [hub](https://github.com/github/hub).
+0. Install [hub](https://github.com/github/hub) and alias it.
 1. Report to [bugzilla](http://icedtea.classpath.org/bugzilla/) and get Bug ID.
 2. Review, comment and test to ready merging.
 3. Get a URL of Pull Request, e.g., https://github.com/HeapStats/heapstats/pull/1

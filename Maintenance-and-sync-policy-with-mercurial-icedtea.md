@@ -31,8 +31,8 @@ We use several repositories and branches as master, develop, release and feature
 
 [1]: Example of icedtea formatted message.
 ```txt
-Bug 2756: The location of "Apply" button in "Exclude Filter".
-
-http://icedtea.classpath.org/bugzilla/show_bug.cgi?id=2756
+Bug 2797: Sync docs and config between icedtea and github
+Reviewed-by: yasuenag
+http://icedtea.classpath.org/bugzilla/show_bug.cgi?id=2797
 Closes #<Number of issue on github>
 ```

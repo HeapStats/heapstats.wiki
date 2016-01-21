@@ -17,17 +17,17 @@ We use several repositories and branches as master, develop, release and feature
 
 ### merge from topic-branches
 
-0. Install [hub](https://github.com/github/hub) and alias it.
-1. Report to [bugzilla](http://icedtea.classpath.org/bugzilla/) and get Bug ID.
-2. Review, comment and test to ready merging.
-3. Get a URL of Pull Request, e.g., https://github.com/HeapStats/heapstats/pull/1
-4. `git am -3 <above URL>` at your local repository of `master`. If you get a conflict, fix it and `git am -continue`.
-5. Add a small fixes at local repository.
+1. Install [hub](https://github.com/github/hub) and alias it.
+2. Report to [bugzilla](http://icedtea.classpath.org/bugzilla/) and get Bug ID.
+3. Review, comment and test to ready merging.
+4. Get a URL of Pull Request, e.g., https://github.com/HeapStats/heapstats/pull/1
+5. `git am -3 <above URL>` at your local repository of `master`. If you get a conflict, fix it and `git am -continue`.
+6. Add a small fixes at local repository.
  * ChangeLog
-6. Commit the fixes and modify commit-message(s) to follow the icedtea format style[1].
+7. Commit the fixes and modify commit-message(s) to follow the icedtea format style[1].
  1. PR have a single commit: `git commit --amend`
- 2. PR have multiple commits: commit the change of 5. and `git rebase -i origin/master`
-7. `push -u origin master`
+ 2. PR have multiple commits: commit the change of 6. and `git rebase -i origin/master`
+8. `push -u origin master`
 
 [1]: Example of icedtea formatted message.
 ```txt

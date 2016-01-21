@@ -26,7 +26,7 @@ We use several repositories and branches as master, develop, release and feature
  * ChangeLog
 6. Commit the fixes and modify commit-message(s) to follow the icedtea format style[1].
  1. PR have a single commit: `git commit --amend`
- 2. PR have multiple commits: `git rebase -i origin/master`
+ 2. PR have multiple commits: commit the change of 5. and `git rebase -i origin/master`
 7. `push -u origin master`
 
 [1]: Example of icedtea formatted message.

@@ -29,6 +29,8 @@ We use several repositories and branches as master, develop, release and feature
  2. PR have multiple commits: commit the change of 6. and `git rebase -i origin/master`
 8. `push -u origin master`
 
+NOTE: if you use Fedora, you can install hub through dnf. You have to run ```hub``` in step 5.
+
 [1]: Example of icedtea formatted message.
 ```txt
 Bug 2797: Sync docs and config between icedtea and github

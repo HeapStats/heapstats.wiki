@@ -17,13 +17,15 @@ We use several repositories and branches as master, develop, release and feature
 
 ### merge from topic-branches
 
-1. Install [hub](https://github.com/github/hub) and alias it.
+1. Install [hub](https://github.com/github/hub) and alias it `eval "$(hub alias -s)"`.
 2. Report to [bugzilla](http://icedtea.classpath.org/bugzilla/) and get Bug ID.
 3. Review, comment and test to ready merging.
 4. Get a URL of Pull Request, e.g., https://github.com/HeapStats/heapstats/pull/1
-5. `hub am -3 <above URL>` at your local repository of `master`. If you get a conflict, fix it and `git am -continue`.
+5. `git am -3 <above URL>` at your local repository of `master`. If you get a conflict, fix it and `git am -continue`.
+ * Use `hub am -3` if you do not alias.
 6. Add a small fixes at local repository.
  * ChangeLog
+ * `git add <changed files>`
 7. Commit the fixes and modify commit-message(s) to follow the icedtea format style[1].
  1. PR have a single commit: `git commit --amend`
  2. PR have multiple commits: commit the change of 6. and `git rebase -i origin/master`

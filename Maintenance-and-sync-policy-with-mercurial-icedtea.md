@@ -1,7 +1,7 @@
 # Maintenance and sync policy
 
-***NOTE***: This page shows how maintainers maintain and sync the codes between github and icedtea.
-If you are contributor, you do not need to read this. If you are maintainer, you MUST read.
+***NOTE***: This page shows how maintain and sync the codes between github and icedtea.
+If you are a contributor, you do not need to read this. If you are a maintainer, you MUST read.
 
 ## Repository and Branching model
 
